@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quint:Essence Capital S.A. – Bankenunabhängige Vermögensverwaltung in Luxemburg. Qualitätsorientierte Anlagestrategie, beaufsichtigt durch die CSSF." />
+  <meta name="keywords" content="Quint:Essence Capital, Vermögensverwaltung, Luxembourg, CSSF, Mischfonds, Qualitätsinvestment" />
+  <meta property="og:title" content="Quint:Essence Capital S.A." />
+  <meta property="og:description" content="Qualität als oberstes Gebot. Unabhängige Vermögensverwaltung seit 1995." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.q-capital.lu" />
+  <title>Quint:Essence Capital S.A. | Qualität. Unabhängigkeit. Beständigkeit.</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Quint:Essence Capital - Home">
+        <span class="logo-quint">Quint</span><span class="logo-colon">:</span><span class="logo-essence">Essence</span>
+        <span class="logo-capital">CAPITAL</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#about" data-i18n="nav.about" class="nav-link">Über uns</a></li>
+        <li><a href="#funds" data-i18n="nav.funds" class="nav-link">Fonds</a></li>
+        <li><a href="#philosophy" data-i18n="nav.philosophy" class="nav-link">Philosophie</a></li>
+        <li><a href="#recognition" data-i18n="nav.recognition" class="nav-link">Auszeichnungen</a></li>
+        <li><a href="#contact" data-i18n="nav.contact" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <div class="lang-switcher" role="group" aria-label="Language selection">
+        <button class="lang-btn active" data-lang="de" aria-pressed="true">DE</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section id="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge fade-in" data-i18n="hero.badge">Gegründet 1995 · Luxemburg · CSSF beaufsichtigt</div>
+      <h1 class="hero-title fade-in" id="hero-title">
+        <span class="hero-line" data-i18n="hero.line1">Qualität als</span>
+        <span class="hero-line hero-line--gold" data-i18n="hero.line2">oberstes Gebot.</span>
+      </h1>
+      <p class="hero-subtitle fade-in" data-i18n="hero.subtitle">
+        Bankenunabhängige Vermögensverwaltung für Investoren, die Substanz über Spekulation stellen. Luxemburg seit 1995.
+      </p>
+      <div class="hero-ctas fade-in">
+        <a href="#funds" class="btn btn-primary" data-i18n="hero.cta1">Unsere Fonds</a>
+        <a href="#about" class="btn btn-secondary" data-i18n="hero.cta2">Mehr erfahren</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+    </div>
+
+    <!-- Trust bar -->
+    <div class="hero-trust" aria-label="Trust indicators">
+      <div class="trust-item">
+        <span class="trust-number">30+</span>
+        <span class="trust-label" data-i18n="trust.years">Jahre Erfahrung</span>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item">
+        <span class="trust-number">4</span>
+        <span class="trust-label" data-i18n="trust.funds">Öffentliche Fonds</span>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item">
+        <span class="trust-number">#1</span>
+        <span class="trust-label" data-i18n="trust.award">Stiftung Warentest</span>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item">
+        <span class="trust-number">CSSF</span>
+        <span class="trust-label" data-i18n="trust.regulated">Reguliert</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="about.eyebrow">Über uns</span>
+        <h2 class="section-title" id="about-title" data-i18n="about.title">Unabhängig. Qualitätsorientiert. Beständig.</h2>
+        <p class="section-subtitle" data-i18n="about.subtitle">Eine Philosophie, die sich seit 1995 bewährt hat.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">
+            Quint:Essence Capital S.A. wurde 1995 in Luxemburg gegründet und ist eine vollständig bankenunabhängige Vermögensverwaltungsgesellschaft. Seit 2008 verwalten wir die Ersparnisse und Vermögenswerte unserer Kunden nach einer klar definierten, qualitätsorientierten Anlagephilosophie.
+          </p>
+          <p data-i18n="about.p2">
+            Unser Gründer Franz Schulz bringt über 40 Jahre Berufserfahrung im Finanzsektor mit. Mit einem Team von Experten verwalten wir konzentrierte, aktiv gemanagte Portfolios, die ausschließlich in Qualitätswertpapiere investieren – um langfristige Renditen für unsere Kunden zu erzielen.
+          </p>
+          <p data-i18n="about.p3">
+            Als bankenunabhängige Gesellschaft haben wir keine Verpflichtung gegenüber Produktanbietern oder Vertriebsinteressen. Unser einziges Ziel ist der langfristige Erfolg Ihrer Anlage.
+          </p>
+          <blockquote class="about-quote">
+            <p data-i18n="about.quote">"Wir setzen auf kompromisslose Qualität statt auf kurzfristige Trends – denn Qualität setzt sich langfristig durch."</p>
+            <footer>
+              <cite>Franz Schulz</cite>
+              <span data-i18n="about.quote_title">, Gründer & Geschäftsführer</span>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="about-values reveal">
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3l1.912 5.813L19.5 9l-5.588 3.813L15.825 18 12 14.813 8.175 18l1.913-5.187L4.5 9l5.588-.187L12 3z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="about.v1_title">Qualität</h3>
+            <p data-i18n="about.v1_desc">Qualität ist das entscheidende Kriterium unserer Anlageauswahl. Wir investieren nur in substanzstarke, markenstarke und technologisch führende Unternehmen.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="about.v2_title">Risikominimierung</h3>
+            <p data-i18n="about.v2_desc">Kapitalerhalt hat Priorität. Risikominimierung ist die Grundlage für nachhaltigen Vermögensaufbau – nicht Gewinnmaximierung um jeden Preis.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3zm7.07 16.97l2.51-7.39M13.6 9.58l7.39-2.51"/>
+              </svg>
+            </div>
+            <h3 data-i18n="about.v3_title">Unabhängigkeit</h3>
+            <p data-i18n="about.v3_desc">Keine Bankanbindung, keine Vertriebsinteressen. Vollständige Transparenz und ausschließliche Ausrichtung am Interesse unserer Anleger.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key facts -->
+      <div class="facts-bar reveal">
+        <div class="fact-item">
+          <strong data-i18n="fact.founded_label">Gegründet</strong>
+          <span data-i18n="fact.founded">1995, Luxemburg</span>
+        </div>
+        <div class="fact-item">
+          <strong data-i18n="fact.reg_label">Registrierung</strong>
+          <span>RC Luxembourg B.53.021</span>
+        </div>
+        <div class="fact-item">
+          <strong data-i18n="fact.reg_auth">Aufsicht</strong>
+          <a href="https://www.cssf.lu" target="_blank" rel="noopener noreferrer">CSSF Luxembourg</a>
+        </div>
+        <div class="fact-item">
+          <strong data-i18n="fact.managing_label">Verwaltend seit</strong>
+          <span data-i18n="fact.managing">2008</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FUNDS
+  ═══════════════════════════════════════════ -->
+  <section id="funds" aria-labelledby="funds-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="funds.eyebrow">Unsere Fonds</span>
+        <h2 class="section-title" id="funds-title" data-i18n="funds.title">Vier Strategien. Eine Philosophie.</h2>
+        <p class="section-subtitle" data-i18n="funds.subtitle">Wählen Sie die Strategie, die Ihrem Risikoprofil und Ihren Renditezielen entspricht.</p>
+      </div>
+
+      <div class="funds-grid">
+
+        <!-- Fund 1: Defensive -->
+        <article class="fund-card reveal" aria-labelledby="fund-defensive-title">
+          <div class="fund-risk fund-risk--low">
+            <span data-i18n="fund.risk_low">Geringes Risiko</span>
+          </div>
+          <div class="fund-header">
+            <div class="fund-icon fund-icon--defensive" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fund-name" id="fund-defensive-title">Quint:Essence Strategy <strong>Defensive</strong></h3>
+              <div class="fund-wkn">WKN 974560</div>
+            </div>
+          </div>
+          <p class="fund-desc" data-i18n="fund.defensive_desc">Kapitalerhalt mit angemessener Rendite. Aktiv gemanagter Mischfonds mit bis zu 35% Aktienanteil. Ausgezeichnet als bester Mischfonds mit geringem Risiko.</p>
+          <ul class="fund-features">
+            <li data-i18n="fund.def_f1">Aktienquote 0–35% je nach Marktlage</li>
+            <li data-i18n="fund.def_f2">Fokus auf Kapitalerhalt</li>
+            <li data-i18n="fund.def_f3">#1 Stiftung Warentest / Finanztest</li>
+          </ul>
+          <div class="fund-links">
+            <a href="https://www.bloomberg.com/quote/GN4A:GR" target="_blank" rel="noopener noreferrer" class="fund-link fund-link--bloomberg" aria-label="Bloomberg Analyse – Strategy Defensive">
+              <span>Bloomberg</span>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+            </a>
+            <a href="https://q-capital.lu/fonds-quintessence-strategy-defensive/" target="_blank" rel="noopener noreferrer" class="fund-link" data-i18n="fund.details">Details</a>
+          </div>
+        </article>
+
+        <!-- Fund 2: Dynamic -->
+        <article class="fund-card reveal" aria-labelledby="fund-dynamic-title">
+          <div class="fund-risk fund-risk--medium">
+            <span data-i18n="fund.risk_medium">Ausgewogenes Risiko</span>
+          </div>
+          <div class="fund-header">
+            <div class="fund-icon fund-icon--dynamic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fund-name" id="fund-dynamic-title">Quint:Essence Strategy <strong>Dynamic</strong></h3>
+              <div class="fund-wkn">WKN 974561 · ISIN LU0063042229</div>
+            </div>
+          </div>
+          <p class="fund-desc" data-i18n="fund.dynamic_desc">Kapitalwachstum durch Investitionen in markenstarke, dividendenstarke Qualitätsunternehmen. Maximal 30 konzentrierte Positionen – ohne Banken und Versicherungen.</p>
+          <ul class="fund-features">
+            <li data-i18n="fund.dyn_f1">Sektoren: Konsum, Gesundheit, Technologie, Energie</li>
+            <li data-i18n="fund.dyn_f2">Max. 30 Positionen (konzentriert)</li>
+            <li data-i18n="fund.dyn_f3">Keine Banken- oder Versicherungstitel</li>
+          </ul>
+          <div class="fund-links">
+            <a href="https://www.bloomberg.com/quote/QUESSDA:LX" target="_blank" rel="noopener noreferrer" class="fund-link fund-link--bloomberg" aria-label="Bloomberg Analyse – Strategy Dynamic">
+              <span>Bloomberg</span>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+            </a>
+            <a href="https://www.onvista.de/fonds/QUINT-ESSENCE-STRATEGY-DYNAMIC-B-EUR-ACC-Fonds-LU0063042229" target="_blank" rel="noopener noreferrer" class="fund-link" aria-label="Onvista Fondsdaten">Onvista</a>
+            <a href="https://q-capital.lu/fonds-quintessence-strategy-dynamic/" target="_blank" rel="noopener noreferrer" class="fund-link" data-i18n="fund.details">Details</a>
+          </div>
+        </article>
+
+        <!-- Fund 3: Select -->
+        <article class="fund-card reveal" aria-labelledby="fund-select-title">
+          <div class="fund-risk fund-risk--medium">
+            <span data-i18n="fund.risk_medium">Ausgewogenes Risiko</span>
+          </div>
+          <div class="fund-header">
+            <div class="fund-icon fund-icon--select" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fund-name" id="fund-select-title">Quint:Essence Strategy <strong>Select</strong></h3>
+              <div class="fund-wkn">Bloomberg GN4C:GR · GN4E:QT</div>
+            </div>
+          </div>
+          <p class="fund-desc" data-i18n="fund.select_desc">Globales Wachstum mit aktivem Risikomanagement. Investiert weltweit in ETFs, Aktien, Anleihen, Geldmarktinstrumente, Zertifikate und Derivate.</p>
+          <ul class="fund-features">
+            <li data-i18n="fund.sel_f1">Globale Diversifikation</li>
+            <li data-i18n="fund.sel_f2">Multi-Asset-Ansatz</li>
+            <li data-i18n="fund.sel_f3">Aktives Risikomanagement</li>
+          </ul>
+          <div class="fund-links">
+            <a href="https://www.bloomberg.com/quote/GN4C:GR" target="_blank" rel="noopener noreferrer" class="fund-link fund-link--bloomberg" aria-label="Bloomberg Analyse – Strategy Select">
+              <span>Bloomberg</span>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+            </a>
+            <a href="https://q-capital.lu/fonds-quintessence-strategy-select/" target="_blank" rel="noopener noreferrer" class="fund-link" data-i18n="fund.details">Details</a>
+          </div>
+        </article>
+
+        <!-- Fund 4: Social Media & Technology -->
+        <article class="fund-card reveal" aria-labelledby="fund-smat-title">
+          <div class="fund-risk fund-risk--high">
+            <span data-i18n="fund.risk_high">Höheres Risiko</span>
+          </div>
+          <div class="fund-header">
+            <div class="fund-icon fund-icon--smat" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fund-name" id="fund-smat-title">Quint:Essence Strategy <strong>Social Media &amp; Technology</strong></h3>
+              <div class="fund-wkn">ISIN LU1074555829 · LU1074556041</div>
+            </div>
+          </div>
+          <p class="fund-desc" data-i18n="fund.smat_desc">Aggressiver, aktiver Mischfonds mit Fokus auf globale digitale Marktführer in Social Media und Technologie. 60% Aktien, investiert in führende Unternehmen der digitalen Wirtschaft.</p>
+          <ul class="fund-features">
+            <li data-i18n="fund.smat_f1">KI- und Technologiefokus</li>
+            <li data-i18n="fund.smat_f2">Globale Digital-Champions</li>
+            <li data-i18n="fund.smat_f3">60% Aktien / 40% Anleihen</li>
+          </ul>
+          <div class="fund-links">
+            <a href="https://www.onvista.de/fonds/QUINT-ESSENCE-STRATEGY-SOCIAL-MEDIA-TECHNOLOGY-R-EUR-ACC-Fonds-LU1074555829" target="_blank" rel="noopener noreferrer" class="fund-link fund-link--bloomberg" aria-label="Onvista – Strategy Social Media & Technology">
+              <span>Onvista</span>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+            </a>
+            <a href="https://q-capital.lu/fonds-strategy-social-media-and-technology/" target="_blank" rel="noopener noreferrer" class="fund-link" data-i18n="fund.details">Details</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Institutional note -->
+      <div class="institutional-note reveal">
+        <div class="institutional-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="fund.inst_title">Institutionelle Anleger &amp; Family Offices</h3>
+          <p data-i18n="fund.inst_desc">Quint:Essence Capital bietet auch maßgeschneiderte Fondslösungen für institutionelle Investoren und Family Offices. Kontaktieren Sie uns für weitere Informationen.</p>
+        </div>
+        <a href="#contact" class="btn btn-secondary" data-i18n="fund.inst_cta">Anfrage stellen</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       INVESTMENT PHILOSOPHY
+  ═══════════════════════════════════════════ -->
+  <section id="philosophy" aria-labelledby="philosophy-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="phil.eyebrow">Anlagephilosophie</span>
+        <h2 class="section-title" id="philosophy-title" data-i18n="phil.title">Die Quintessenz unseres Ansatzes</h2>
+        <p class="section-subtitle" data-i18n="phil.subtitle">Drei Prinzipien, die seit über drei Jahrzehnten unsere Anlageentscheidungen leiten.</p>
+      </div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-card reveal">
+          <div class="philosophy-num" aria-hidden="true">01</div>
+          <h3 data-i18n="phil.p1_title">Qualität vor Quantität</h3>
+          <p data-i18n="phil.p1_desc">Wir investieren ausschließlich in Unternehmen mit nachgewiesener Qualität: starke Marken, technologische Führerschaft, solide Bilanzen und beständige Cashflows. Kein Bankensektor, keine kurzfristigen Spekulationen.</p>
+          <div class="philosophy-detail">
+            <span data-i18n="phil.p1_detail">Maximal 30 Positionen pro Portfolio</span>
+          </div>
+        </div>
+        <div class="philosophy-card philosophy-card--featured reveal">
+          <div class="philosophy-num" aria-hidden="true">02</div>
+          <h3 data-i18n="phil.p2_title">Risikominimierung als Fundament</h3>
+          <p data-i18n="phil.p2_desc">Kapitalschutz kommt vor Gewinnmaximierung. Durch antizyklisches Investieren, strenge Positionslimits und aktives Risikomanagement schützen wir das Vermögen unserer Kunden auch in turbulenten Märkten.</p>
+          <div class="philosophy-detail">
+            <span data-i18n="phil.p2_detail">Antizyklischer Investmentstil</span>
+          </div>
+        </div>
+        <div class="philosophy-card reveal">
+          <div class="philosophy-num" aria-hidden="true">03</div>
+          <h3 data-i18n="phil.p3_title">Langfristige Perspektive</h3>
+          <p data-i18n="phil.p3_desc">Nachhaltiger Vermögensaufbau erfordert Geduld und Disziplin. Wir ignorieren Marktlärm und kurzfristige Trends, um auf die wesentlichen Treiber langfristiger Wertschöpfung zu fokussieren.</p>
+          <div class="philosophy-detail">
+            <span data-i18n="phil.p3_detail">Seit 1995 konsequent umgesetzt</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Investment sectors -->
+      <div class="sectors-bar reveal" aria-label="Investment sectors">
+        <div class="sectors-label" data-i18n="phil.sectors_label">Fokus-Sektoren:</div>
+        <div class="sectors-list">
+          <span class="sector-tag" data-i18n="sector.consumer">Konsumgüter</span>
+          <span class="sector-tag" data-i18n="sector.health">Gesundheit</span>
+          <span class="sector-tag" data-i18n="sector.tech">Technologie</span>
+          <span class="sector-tag" data-i18n="sector.energy">Energie</span>
+          <span class="sector-tag" data-i18n="sector.infra">Infrastruktur</span>
+          <span class="sector-tag" data-i18n="sector.commodities">Rohstoffe</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       RECOGNITION / AWARDS
+  ═══════════════════════════════════════════ -->
+  <section id="recognition" aria-labelledby="recognition-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow" data-i18n="rec.eyebrow">Auszeichnungen &amp; Referenzen</span>
+        <h2 class="section-title" id="recognition-title" data-i18n="rec.title">Anerkannte Qualität</h2>
+        <p class="section-subtitle" data-i18n="rec.subtitle">Externe Anerkennung durch unabhängige, renommierte Institutionen bestätigt unsere Anlagephilosophie.</p>
+      </div>
+
+      <div class="recognition-grid">
+
+        <!-- Stiftung Warentest / Finanztest -->
+        <div class="recognition-card recognition-card--featured reveal">
+          <div class="rec-badge">
+            <div class="rec-number">#1</div>
+            <div class="rec-label-sm" data-i18n="rec.finanztest_rank">Platz</div>
+          </div>
+          <div class="rec-content">
+            <h3>Stiftung Warentest / Finanztest</h3>
+            <p data-i18n="rec.finanztest_desc">Die Quint:Essence Strategy Defensive wurde von Stiftung Warentest mit dem ersten Platz unter den besten Mischfonds mit geringem Risiko ausgezeichnet – mehrfach und als bester Mischfonds über alle sechs Kategorien.</p>
+            <a href="https://www.test.de" target="_blank" rel="noopener noreferrer" class="rec-link" aria-label="Stiftung Warentest Website">
+              <span>test.de</span>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bloomberg -->
+        <div class="recognition-card reveal">
+          <div class="rec-logo rec-logo--bloomberg" aria-hidden="true">Bloomberg</div>
+          <h3>Bloomberg</h3>
+          <p data-i18n="rec.bloomberg_desc">Alle Quint:Essence-Fonds sind auf Bloomberg gelistet und regelmäßig zitiert. Professionelle Investoren können unsere Fondsperformance über Bloomberg Terminal analysieren.</p>
+          <div class="rec-tickers">
+            <a href="https://www.bloomberg.com/quote/GN4A:GR" target="_blank" rel="noopener noreferrer" class="ticker-link">GN4A:GR</a>
+            <a href="https://www.bloomberg.com/quote/GN4C:GR" target="_blank" rel="noopener noreferrer" class="ticker-link">GN4C:GR</a>
+            <a href="https://www.bloomberg.com/quote/QUESSDA:LX" target="_blank" rel="noopener noreferrer" class="ticker-link">QUESSDA:LX</a>
+          </div>
+        </div>
+
+        <!-- CSSF -->
+        <div class="recognition-card reveal">
+          <div class="rec-logo rec-logo--cssf" aria-hidden="true">CSSF</div>
+          <h3 data-i18n="rec.cssf_title">CSSF – Reguliert &amp; Beaufsichtigt</h3>
+          <p data-i18n="rec.cssf_desc">Quint:Essence Capital S.A. ist bei der Commission de Surveillance du Secteur Financier (CSSF) in Luxemburg registriert und unterliegt deren laufender Aufsicht. Registrierung: RC Luxembourg B.53.021.</p>
+          <a href="https://www.cssf.lu" target="_blank" rel="noopener noreferrer" class="rec-link" aria-label="CSSF Luxembourg Website">
+            <span>cssf.lu</span>
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+          </a>
+        </div>
+
+        <!-- Onvista -->
+        <div class="recognition-card reveal">
+          <div class="rec-logo rec-logo--onvista" aria-hidden="true">onvista</div>
+          <h3>onvista</h3>
+          <p data-i18n="rec.onvista_desc">Unsere Fondsdaten sind auf onvista.de verfügbar und werden regelmäßig aktualisiert. Privatanleger können dort Fondskurse, Charts und Kennzahlen einsehen.</p>
+          <a href="https://www.onvista.de/fonds/QUINT-ESSENCE-STRATEGY-DYNAMIC-B-EUR-ACC-Fonds-LU0063042229" target="_blank" rel="noopener noreferrer" class="rec-link" aria-label="onvista Fondsdaten">
+            <span>onvista.de</span>
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z"/><path d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z"/></svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Performance disclaimer (CSSF/MiFID II compliant) -->
+      <div class="performance-disclaimer reveal" role="note" aria-label="Performance disclaimer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+        <p data-i18n="rec.disclaimer">
+          Die frühere Wertentwicklung ist kein verlässlicher Indikator für künftige Ergebnisse. Alle Angaben zu Auszeichnungen beziehen sich auf historische Zeiträume. Anleger können weniger als den investierten Betrag zurückerhalten. Bitte lesen Sie den aktuellen Prospekt und die wesentlichen Anlegerinformationen (KID/KIID) vor einer Anlageentscheidung.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">Kontakt</span>
+          <h2 class="section-title" id="contact-title" data-i18n="contact.title">Sprechen wir über Ihre Ziele</h2>
+          <p data-i18n="contact.subtitle">Wir beraten Sie gerne zu unseren Anlagestrategien und wie diese zu Ihren individuellen Zielen und Ihrem Risikoprofil passen.</p>
+
+          <address class="contact-address">
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <strong>Quint:Essence Capital S.A.</strong><br/>
+                2, rue Gabriel Lippmann<br/>
+                L-5365 Munsbach, Luxembourg
+              </div>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.06a16 16 0 0 0 6.03 6.03l1.42-1.41a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <a href="https://q-capital.lu/kontakt/" target="_blank" rel="noopener noreferrer" data-i18n="contact.via_website">Kontakt über unsere Website</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+              <div>
+                <span>RC Luxembourg B.53.021</span><br/>
+                <span>TVA: LU25379354</span>
+              </div>
+            </div>
+          </address>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name" data-i18n="contact.f_name">Name</label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="" data-i18n-ph="contact.f_name_ph" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" data-i18n="contact.f_email">E-Mail</label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="" data-i18n-ph="contact.f_email_ph" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-interest" data-i18n="contact.f_interest">Interesse</label>
+            <select id="contact-interest" name="interest">
+              <option value="" data-i18n="contact.f_int_default">Bitte wählen...</option>
+              <option value="defensive" data-i18n="contact.f_int_defensive">Strategy Defensive</option>
+              <option value="dynamic" data-i18n="contact.f_int_dynamic">Strategy Dynamic</option>
+              <option value="select" data-i18n="contact.f_int_select">Strategy Select</option>
+              <option value="smat" data-i18n="contact.f_int_smat">Social Media &amp; Technology</option>
+              <option value="institutional" data-i18n="contact.f_int_inst">Institutionelle Lösung</option>
+              <option value="other" data-i18n="contact.f_int_other">Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contact-message" data-i18n="contact.f_message">Nachricht</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="" data-i18n-ph="contact.f_msg_ph"></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="contact-gdpr" name="gdpr" required />
+            <label for="contact-gdpr" data-i18n="contact.f_gdpr">Ich bin einverstanden, dass meine Daten zur Bearbeitung meiner Anfrage verwendet werden.</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.f_submit">Anfrage senden</button>
+          <p class="form-note" data-i18n="contact.f_note">Ihre Daten werden vertraulich behandelt und nicht an Dritte weitergegeben. Wir melden uns in der Regel innerhalb von 1–2 Werktagen.</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo" aria-label="Quint:Essence Capital - Back to top">
+            <span class="logo-quint">Quint</span><span class="logo-colon">:</span><span class="logo-essence">Essence</span>
+            <span class="logo-capital">CAPITAL</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Qualitätsorientierte Vermögensverwaltung. Bankenunabhängig seit 1995.</p>
+          <div class="footer-cssf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <span data-i18n="footer.cssf_short">CSSF beaufsichtigt · B.53.021</span>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav-col">
+            <h4 data-i18n="footer.nav_title">Navigation</h4>
+            <ul>
+              <li><a href="#about" data-i18n="nav.about">Über uns</a></li>
+              <li><a href="#funds" data-i18n="nav.funds">Fonds</a></li>
+              <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophie</a></li>
+              <li><a href="#recognition" data-i18n="nav.recognition">Auszeichnungen</a></li>
+              <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4 data-i18n="footer.funds_title">Fonds</h4>
+            <ul>
+              <li><a href="https://q-capital.lu/fonds-quintessence-strategy-defensive/" target="_blank" rel="noopener noreferrer">Strategy Defensive</a></li>
+              <li><a href="https://q-capital.lu/fonds-quintessence-strategy-dynamic/" target="_blank" rel="noopener noreferrer">Strategy Dynamic</a></li>
+              <li><a href="https://q-capital.lu/fonds-quintessence-strategy-select/" target="_blank" rel="noopener noreferrer">Strategy Select</a></li>
+              <li><a href="https://q-capital.lu/fonds-strategy-social-media-and-technology/" target="_blank" rel="noopener noreferrer">Social Media &amp; Tech</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4 data-i18n="footer.legal_title">Rechtliches</h4>
+            <ul>
+              <li><a href="https://q-capital.lu/impressum/" target="_blank" rel="noopener noreferrer" data-i18n="footer.imprint">Impressum</a></li>
+              <li><a href="https://q-capital.lu/datenschutz/" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Datenschutz</a></li>
+              <li><a href="https://www.cssf.lu" target="_blank" rel="noopener noreferrer">CSSF</a></li>
+              <li><a href="#" data-i18n="footer.sfdr">SFDR-Angaben</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <!-- CSSF Regulatory Disclosure (mandatory) -->
+      <div class="footer-regulatory" role="note" aria-label="Regulatory information">
+        <h4 data-i18n="footer.reg_title">Regulatorische Angaben</h4>
+        <p data-i18n="footer.reg_text">
+          Quint:Essence Capital S.A. ist bei der Commission de Surveillance du Secteur Financier (CSSF), 110 route d'Arlon, L-2991 Luxembourg, registriert und beaufsichtigt. Registernummer: RC Luxembourg B.53.021. TVA: LU25379354.
+        </p>
+        <p data-i18n="footer.reg_risk">
+          <strong data-i18n="footer.reg_risk_label">Risikohinweis:</strong> <span data-i18n="footer.reg_risk_text">Die frühere Wertentwicklung ist kein verlässlicher Indikator für künftige Ergebnisse. Anlagen in Fonds sind mit Risiken verbunden, darunter dem möglichen Verlust des investierten Kapitals. Anleger sollten den vollständigen Prospekt und das Basisinformationsblatt (KID/KIID) lesen, bevor sie eine Anlageentscheidung treffen. Diese Website richtet sich ausschließlich an professionelle und sachkundige Anleger und stellt kein öffentliches Angebot dar.</span>
+        </p>
+        <p data-i18n="footer.reg_sfdr">
+          <strong>SFDR:</strong> <span data-i18n="footer.reg_sfdr_text">Informationen zu Nachhaltigkeitsrisiken und zu den wichtigsten nachteiligen Auswirkungen gemäß Verordnung (EU) 2019/2088 (SFDR) sind auf Anfrage oder über die CSSF-Datenbank erhältlich.</span>
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          © <span id="current-year">2025</span> Quint:Essence Capital S.A. · Luxembourg · RC B.53.021
+          · <span data-i18n="footer.rights">Alle Rechte vorbehalten.</span>
+        </p>
+        <div class="footer-lang" role="group" aria-label="Language selection">
+          <button class="lang-btn-sm" data-lang="de">DE</button>
+          <button class="lang-btn-sm" data-lang="fr">FR</button>
+          <button class="lang-btn-sm" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
